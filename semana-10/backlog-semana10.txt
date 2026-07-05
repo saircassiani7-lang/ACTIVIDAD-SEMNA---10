@@ -1,0 +1,9 @@
+Respuestas:
+
+1. Como supervisor quiero recibir una notificacaión en Telegram para revisar un nuevo 
+reporte de nuestra cominidad.
+
+2. Como miembro del equipo de trabajo, quiero analzar reportes para hacer seguimiento.
+
+3. Como ciudadano quiero registrar una situación para dejar evidencia del caso de 
+corrución que estoy pecenciando.

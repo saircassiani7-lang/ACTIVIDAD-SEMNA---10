@@ -1,0 +1,13 @@
+Debe responder estas preguntas:
+
+¿Qué evento activa el flujo?
+Evento: nuevo reporte intruso.
+
+Acción: enviar mensaje a Telegram de alerta de seguridad.
+
+¿Qué mensaje se enviaría a Telegram?
+Mensaje: “An accedido a la seguridad de tú base de datos.”
+
+¿Qué información no debería enviarse por seguridad?
+Información que no debe enviarse: Documentos de identidad,
+teléfonos, claves o datos sensibles y nombres completos.
